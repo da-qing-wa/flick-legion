@@ -1,0 +1,60 @@
+# On every push to main: if the version in package.json has not been released yet, test, build and publish it.
+name: release
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency: release
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: version
+        run: |
+          tag="v$(jq -r .version package.json)"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          if [ -n "$(git ls-remote --tags origin "refs/tags/$tag")" ]; then echo "$tag is already released"; else echo "new=yes" >> "$GITHUB_OUTPUT"; fi
+      # Phones only accept an update signed with the same key, so never release without it
+      - if: steps.version.outputs.new
+        env:
+          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE }}
+          PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          if [ -z "$KEYSTORE" ] || [ -z "$PASSWORD" ]; then
+            echo "::error::Add the secrets ANDROID_KEYSTORE and ANDROID_KEYSTORE_PASSWORD (see docs/DEVELOPMENT.md), then run this again"
+            exit 1
+          fi
+          base64 -d <<< "$KEYSTORE" > "$RUNNER_TEMP/release.keystore"
+      - if: steps.version.outputs.new
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - if: steps.version.outputs.new
+        run: npm ci
+      - if: steps.version.outputs.new
+        run: npm test
+      - if: steps.version.outputs.new
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+      - if: steps.version.outputs.new
+        env:
+          ANDROID_KEYSTORE_FILE: ${{ runner.temp }}/release.keystore
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: npm run apk
+      - if: steps.version.outputs.new
+        env:
+          TAG: ${{ steps.version.outputs.tag }}
+        run: |
+          node scripts/notes.ts "${TAG#v}" > notes.md
+          (cd dist && zip -qr "../flick-legion-web-$TAG.zip" .)
+          cp android/app/build/outputs/apk/release/app-release.apk "flick-legion-$TAG.apk"
+          gh release create "$TAG" "flick-legion-$TAG.apk" "flick-legion-web-$TAG.zip" --target "$GITHUB_SHA" --title "Flick Legion $TAG" --notes-file notes.md

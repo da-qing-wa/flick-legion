@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#3f9fe6">
+<meta name="description" content="Flick Legion is a fan remake of the 2011 iOS game Finger Shot RPG: flick tiny soldiers into each other, and into the sea.">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.svg">
+<title>Flick Legion (Finger Shot RPG Remake)</title>
+</head>
+<body>
+<div id="stage" style="visibility:hidden"></div>
+<img id="boot" src="/icon.svg" alt="">
+
+<div id="hud" hidden>
+  <div id="top">
+    <div class="count team0"><span id="name0"></span> <b id="mine"></b></div>
+    <div id="order"></div>
+    <div class="count team1"><span id="name1"></span> <b id="theirs"></b></div>
+  </div>
+  <p id="hint" hidden></p>
+  <section id="card" hidden>
+    <img id="card-face" alt="">
+    <div><strong id="card-name"></strong><p id="card-stats"></p><p id="card-trait"></p></div>
+  </section>
+  <nav>
+    <button id="speed"></button>
+    <button id="menu"></button>
+  </nav>
+  <aside id="knobs" hidden>
+    <h2></h2>
+    <div id="knob-list"></div>
+    <div class="row"><button id="knob-reset"></button><button id="knob-close" class="primary"></button></div>
+  </aside>
+</div>
+
+<div id="ui"></div>
+<script type="module" src="/src/boot.ts"></script>
+</body>
+</html>

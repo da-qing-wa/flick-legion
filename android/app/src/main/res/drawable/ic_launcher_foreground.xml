@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The helmet from public/icon.svg, also shown while the app starts. Keep the two alike. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.52"
+        android:scaleY="0.52"
+        android:translateX="20.7"
+        android:translateY="21.5">
+        <path android:fillColor="#ffd9b0" android:strokeColor="#2b1b14" android:strokeWidth="5" android:pathData="M26,78a38,35 0 1,0 76,0a38,35 0 1,0 -76,0z" />
+        <path android:fillColor="#4a8fe0" android:strokeColor="#2b1b14" android:strokeWidth="5" android:strokeLineJoin="round" android:pathData="M62,30C44,4 24,12 18,34c14,-8 28,-4 40,6z" />
+        <path android:fillColor="#dfe5ea" android:strokeColor="#2b1b14" android:strokeWidth="5" android:strokeLineJoin="round" android:pathData="M28,66C26,24 102,24 100,66z" />
+        <path android:fillColor="#dfe5ea" android:strokeColor="#2b1b14" android:strokeWidth="5" android:strokeLineJoin="round" android:pathData="M12,68q52,-20 104,0q-52,16 -104,0z" />
+        <path android:fillColor="#2b1b14" android:pathData="M49.5,87a4.5,7 0 1,0 9,0a4.5,7 0 1,0 -9,0z" />
+        <path android:fillColor="#2b1b14" android:pathData="M75.5,87a4.5,7 0 1,0 9,0a4.5,7 0 1,0 -9,0z" />
+    </group>
+</vector>

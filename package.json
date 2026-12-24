@@ -1,0 +1,35 @@
+{
+  "name": "flick-legion",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "phone": "vite --host",
+    "build": "tsc && vite build --base=./",
+    "preview": "vite preview --port 4173 --strictPort",
+    "check": "tsc",
+    "test": "node --test tests/*.test.ts",
+    "campaign": "node scripts/campaign.ts",
+    "balance": "node scripts/balance.ts",
+    "dungeon": "node scripts/dungeon.ts",
+    "version": "node scripts/ios-version.ts",
+    "ios": "npm run build && cap sync ios",
+    "ios:open": "cap open ios",
+    "android": "npm run build && cap sync android",
+    "apk": "npm run android && cd android && ./gradlew assembleRelease"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/ios": "^9.2.1",
+    "@capacitor/preferences": "^9.0.3",
+    "phaser": "^4.3.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
