@@ -1,10 +1,12 @@
 <p align="center"><a href="README.md">English</a> · <b>简体中文</b> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a></p>
 
 <h1 align="center">弹指军团</h1>
-<h3 align="center">指尖射击重制版</h3>
+<h3 align="center">指尖射击玩家致敬作</h3>
 <p align="center">一根手指，弹一下，<i>扑通。</i></p>
 
 <p align="center"><img src="https://img.shields.io/badge/37%20%E4%B8%AA%E5%85%B5%E7%A7%8D-2f7de1?style=for-the-badge" alt="37 个兵种"> <img src="https://img.shields.io/badge/100%20%E5%85%B3-f28c28?style=for-the-badge" alt="100 关"> <img src="https://img.shields.io/badge/10%20%E4%B8%AA%E9%A6%96%E9%A2%86-d63c2f?style=for-the-badge" alt="10 个首领"> <img src="https://img.shields.io/badge/1%20%E5%BA%A7%E6%97%A0%E5%BA%95%E5%9C%B0%E7%89%A2-5b3f8c?style=for-the-badge" alt="1 座无底地牢"> <img src="https://img.shields.io/badge/%E6%B2%A1%E6%9C%89%E5%B9%BF%E5%91%8A%E5%92%8C%E5%86%85%E8%B4%AD-2e9d5b?style=for-the-badge" alt="没有广告和内购"></p>
+
+<p align="center"><a href="https://da-qing-wa.github.io/flick-legion/?lang=zh"><img src="https://img.shields.io/badge/%E7%82%B9%E5%BC%80%E5%B0%B1%E7%8E%A9%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%AE%89%E8%A3%85-d9402f?style=for-the-badge" alt="点开就玩，不用安装"></a></p>
 
 <p align="center"><img src="docs/images/zh/title.jpg" width="100%" alt="标题画面"></p>
 
@@ -279,9 +281,11 @@
 
 ## 开始玩
 
+**点开就玩。** 用手机或电脑打开[在线版](https://da-qing-wa.github.io/flick-legion/?lang=zh)，不用安装。用 iPhone 的话，在 Safari 里打开，点“分享”，再点“添加到主屏幕”，以后从主屏幕进：能全屏，存档也留得住。（一个网站一周没打开，Safari 可能会清掉它的数据。在 Safari 里打的存档不会跟到主屏幕，所以最好一开始就这么做。）
+
 **装到安卓手机。** 用手机打开[最新版本](https://github.com/da-qing-wa/flick-legion/releases/latest)，下载 `flick-legion-….apk`，点开安装。第一次会问你是否允许浏览器安装应用，选允许就行。需要安卓 8 以上，装好以后不用联网。以后有新版，直接下载新的 APK 覆盖安装，存档还在。
 
-**在浏览器里玩。** 从[最新版本](https://github.com/da-qing-wa/flick-legion/releases/latest)下载 `flick-legion-web-…zip`，解压，在那个文件夹里开一个小网站服务。（直接双击 `index.html` 打不开，浏览器不允许这样运行游戏。）
+**下载到电脑上，离线玩。** 从[最新版本](https://github.com/da-qing-wa/flick-legion/releases/latest)下载 `flick-legion-web-…zip`，解压，在那个文件夹里开一个小网站服务。（直接双击 `index.html` 打不开，浏览器不允许这样运行游戏。）
 
 ```bash
 python3 -m http.server 8000
@@ -306,9 +310,10 @@ npm run dev
 
 ## 幕后
 
-规则、数值、地图和平衡工具写在[开发说明](docs/DEVELOPMENT.md)里；我查到的原作资料，以及重制版为什么做成这样，写在[设计笔记](docs/DESIGN.md)里。
+规则、数值、地图和平衡工具写在[开发说明](docs/DEVELOPMENT.md)里；我查到的原作资料，以及这款致敬作为什么做成这样，写在[设计笔记](docs/DESIGN.md)里。
 
 ## 关于原作
 
-这是玩家自制的非官方、非商业重制，和原作《指尖射击》（指尖射擊，Finger Shot RPG）的开发商 Magic Cube 没有关系，提到旧名字，只是为了让想念它的人能找到这里。原作的图片、声音、地图和代码，一样都没有用。
+这是玩家自制的非官方、非商业致敬作，和原作《指尖射击》（指尖射擊，Finger Shot RPG）的开发商 Magic Cube 没有关系，提到旧名字，只是为了让想念它的人能找到这里。原作的图片、声音、地图和代码，一样都没有用。
 
+本项目以 [MIT 许可证](LICENSE)开源：随便用、随便改，保留许可证里的版权声明就行。

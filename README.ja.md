@@ -1,10 +1,12 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ko.md">한국어</a> · <b>日本語</b></p>
 
 <h1 align="center">ゆびさき軍団</h1>
-<h3 align="center">フィンガーショットRPG リメイク</h3>
+<h3 align="center">フィンガーショットRPG ファンオマージュ</h3>
 <p align="center">指一本で、ぴんっ。<i>ドボン！</i></p>
 
 <p align="center"><img src="https://img.shields.io/badge/%E5%85%B5%E7%A8%AE%2037-2f7de1?style=for-the-badge" alt="兵種 37"> <img src="https://img.shields.io/badge/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8%20100-f28c28?style=for-the-badge" alt="ステージ 100"> <img src="https://img.shields.io/badge/%E3%83%9C%E3%82%B9%2010-d63c2f?style=for-the-badge" alt="ボス 10"> <img src="https://img.shields.io/badge/%E7%B5%82%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84%E3%83%80%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%B3-5b3f8c?style=for-the-badge" alt="終わらないダンジョン"> <img src="https://img.shields.io/badge/%E5%BA%83%E5%91%8A%E3%82%82%E8%AA%B2%E9%87%91%E3%82%82%E3%81%AA%E3%81%97-2e9d5b?style=for-the-badge" alt="広告も課金もなし"></p>
+
+<p align="center"><a href="https://da-qing-wa.github.io/flick-legion/?lang=ja"><img src="https://img.shields.io/badge/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E4%B8%8D%E8%A6%81%E3%81%A7%E3%81%99%E3%81%90%E9%81%8A%E3%81%B6-d9402f?style=for-the-badge" alt="インストール不要ですぐ遊ぶ"></a></p>
 
 <p align="center"><img src="docs/images/ja/title.jpg" width="100%" alt="タイトル画面"></p>
 
@@ -279,9 +281,11 @@ Android スマホと iPhone には本物のアプリとして入れられるし�
 
 ## 遊んでみる
 
+**今すぐ遊ぶ。** スマホかパソコンで[オンライン版](https://da-qing-wa.github.io/flick-legion/?lang=ja)を開くだけ。インストールはいらない。iPhone なら Safari で開き、「共有」、「ホーム画面に追加」の順にタップして、ホーム画面から遊ぼう。全画面になり、セーブも残りやすい。（一週間開かなかったサイトのデータは、Safari が消すことがある。Safari で作ったセーブはホーム画面には引き継がれないので、最初にやっておくのがおすすめ。）
+
 **Android スマホで。** スマホで[最新リリース](https://github.com/da-qing-wa/flick-legion/releases/latest)を開き、`flick-legion-….apk` をダウンロードしてタップする。初回だけ、ブラウザからのアプリのインストールを許可するか聞かれるので、許可する。Android 8 以降が必要で、入れたあとはネット接続もいらない。新しい版が出たら、上からそのままインストールすれば、セーブデータは残る。
 
-**ブラウザで。** [最新リリース](https://github.com/da-qing-wa/flick-legion/releases/latest)から `flick-legion-web-…zip` をダウンロードして解凍し、そのフォルダで小さな Web サーバーを動かす。（`index.html` をダブルクリックしても動かない。ブラウザがそういう開き方のゲームを止めるため。）
+**パソコンにダウンロードしてオフラインで。** [最新リリース](https://github.com/da-qing-wa/flick-legion/releases/latest)から `flick-legion-web-…zip` をダウンロードして解凍し、そのフォルダで小さな Web サーバーを動かす。（`index.html` をダブルクリックしても動かない。ブラウザがそういう開き方のゲームを止めるため。）
 
 ```bash
 python3 -m http.server 8000
@@ -310,4 +314,6 @@ npm run dev
 
 ## 原作について
 
-これはファンが作った非公式、非商業のリメイクで、原作『Finger Shot RPG』を開発した Magic Cube とは関係がない。昔の名前を載せているのは、あのゲームを懐かしむ人がここを見つけられるようにするため。原作の絵、音、マップ、コードは一切使っていない。
+これはファンが作った非公式、非商業のオマージュ作品で、原作『Finger Shot RPG』を開発した Magic Cube とは関係がない。昔の名前を載せているのは、あのゲームを懐かしむ人がここを見つけられるようにするため。原作の絵、音、マップ、コードは一切使っていない。
+
+このプロジェクトは [MIT ライセンス](LICENSE)のオープンソース。著作権表示さえ残せば、自由に使って、自由に改造していい。

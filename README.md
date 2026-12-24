@@ -1,10 +1,12 @@
 <p align="center"><b>English</b> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a></p>
 
 <h1 align="center">Flick Legion</h1>
-<h3 align="center">Finger Shot RPG Remake</h3>
+<h3 align="center">A Finger Shot RPG Fan Tribute</h3>
 <p align="center">One finger. One flick. <i>Splash.</i></p>
 
 <p align="center"><img src="https://img.shields.io/badge/37%20fighters-2f7de1?style=for-the-badge" alt="37 fighters"> <img src="https://img.shields.io/badge/100%20stages-f28c28?style=for-the-badge" alt="100 stages"> <img src="https://img.shields.io/badge/10%20bosses-d63c2f?style=for-the-badge" alt="10 bosses"> <img src="https://img.shields.io/badge/1%20endless%20dungeon-5b3f8c?style=for-the-badge" alt="1 endless dungeon"> <img src="https://img.shields.io/badge/no%20ads%2C%20no%20purchases-2e9d5b?style=for-the-badge" alt="no ads, no purchases"></p>
+
+<p align="center"><a href="https://da-qing-wa.github.io/flick-legion/"><img src="https://img.shields.io/badge/Play%20now%20in%20your%20browser-d9402f?style=for-the-badge" alt="Play now in your browser"></a></p>
 
 <p align="center"><img src="docs/images/en/title.jpg" width="100%" alt="Title screen"></p>
 
@@ -279,9 +281,11 @@ It installs on Android and iPhone as a real app, and runs in any modern browser.
 
 ## Play it
 
+**Right now, in the browser.** Open the [online version](https://da-qing-wa.github.io/flick-legion/) on a phone or a computer. Nothing to install. On an iPhone, open it in Safari, tap Share and then Add to Home Screen, and play from there: the game fills the screen, and your save lasts. (Safari may clear the data of a site you have not opened for a week. A save made in Safari does not move to the home screen, so do this first.)
+
 **On an Android phone.** On the phone, open the [latest release](https://github.com/da-qing-wa/flick-legion/releases/latest), download `flick-legion-….apk` and tap it. The first time, Android asks whether your browser may install apps: allow it. You need Android 8 or newer, and no internet connection once it is installed. To update, install the newer file over the old one. Your save stays.
 
-**In the browser.** Download `flick-legion-web-…zip` from the [latest release](https://github.com/da-qing-wa/flick-legion/releases/latest), unzip it, and start a small web server in that folder. (Double-clicking `index.html` does not work, because browsers block games opened that way.)
+**On your own computer, offline.** Download `flick-legion-web-…zip` from the [latest release](https://github.com/da-qing-wa/flick-legion/releases/latest), unzip it, and start a small web server in that folder. (Double-clicking `index.html` does not work, because browsers block games opened that way.)
 
 ```bash
 python3 -m http.server 8000
@@ -306,8 +310,10 @@ The game speaks **English, 简体中文, 한국어 and 日本語**. Switch at th
 
 ## Behind the scenes
 
-The rules, stats, maps and balance tools are described in the [development guide](docs/DEVELOPMENT.md). What I could find about the original, and why the remake is the way it is, is in the [design notes](docs/DESIGN.md).
+The rules, stats, maps and balance tools are described in the [development guide](docs/DEVELOPMENT.md). What I could find about the original, and why this tribute is the way it is, is in the [design notes](docs/DESIGN.md).
 
 ## A note on the original
 
-This is an unofficial, non-commercial fan remake. It is not connected to Magic Cube, who made *Finger Shot RPG*. The old name appears only so that people who miss the game can find this one. Nothing from the original was copied: no images, no sounds, no maps, no code.
+This is an unofficial, non-commercial fan tribute. It is not connected to Magic Cube, who made *Finger Shot RPG*. The old name appears only so that people who miss the game can find this one. Nothing from the original was copied: no images, no sounds, no maps, no code.
+
+This project is open source under the [MIT License](LICENSE): use it and change it as you like, just keep the copyright notice.

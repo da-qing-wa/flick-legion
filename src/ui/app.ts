@@ -3,6 +3,7 @@ import { isOff, sfx, toggle } from '../game/audio.ts';
 import { playMusic } from '../game/music.ts';
 import { chooseLang, feel, firstTime, progress, resetProgress, saveProgress } from '../game/save.ts';
 import type { BattleScene } from '../game/scene.ts';
+import { losesSaves } from '../game/store.ts';
 import type { Hud } from '../game/hud.ts';
 import { LANGS, currentLang, t, type Phrase } from '../i18n.ts';
 import { MAX_CAP, MAX_UNITS, MEDALS, PER_REGION, REGIONS, STAGES, bossOf, bounty, capPrice, medalFor, nextCap, unlockOf, upgradePrice, type Stage } from '../sim/campaign.ts';
@@ -94,12 +95,13 @@ export class App {
     const open = dungeonOpen(progress);
     const down = button('', () => this.dungeon.open(), !open && icon('lock'), t(progress.dungeon.run ? 'Back to dungeon' : 'Survival Dungeon'));
     down.disabled = !open;
-    this.show('title', langs, h('div', 'name', logo, h('p', 'subtitle', t('Finger Shot RPG Remake'))), troop,
+    this.show('title', langs, h('div', 'name', logo, h('p', 'subtitle', t('A Finger Shot RPG Fan Tribute'))), troop,
       h('div', 'menu',
         button('big primary', () => (started ? this.map() : this.prep(0)), t(started ? 'Continue' : 'Start')),
         h('div', 'row', down, button('', () => this.practiceGround(), t('Practice'))),
         !open && h('p', 'locked-note', t('Clear stage {n} to open the Survival Dungeon', { n: OPEN_AFTER })),
-        h('div', 'row', sound('sound', t('Sound')), sound('music', t('Music')), started && button('small', () => this.confirmReset(), t('Start over')))));
+        h('div', 'row', sound('sound', t('Sound')), sound('music', t('Music')), started && button('small', () => this.confirmReset(), t('Start over'))),
+        !started && losesSaves() && h('p', 'locked-note', t('For full screen and a save that lasts: tap Share, then Add to Home Screen'))));
   }
 
   private confirmReset(): void {

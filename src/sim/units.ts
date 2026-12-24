@@ -4,7 +4,7 @@ export type ClassicKind =
   | 'footman' | 'pike' | 'archer' | 'heavy' | 'mage' | 'shield' | 'longbow' | 'heavypike' | 'crossbow'
   | 'illusion' | 'swordsman' | 'wizard' | 'crusader' | 'crossbowcav' | 'priest' | 'mace' | 'repeater' | 'frost'
   | 'heavycav' | 'arbalest' | 'firewall' | 'tower' | 'monk' | 'berserker' | 'sniper' | 'swift' | 'viking';
-/** Kinds added by the remake. */
+/** Kinds that were not in the original. */
 export type NewKind = 'engineer' | 'wind' | 'lightcav' | 'assassin' | 'banner' | 'flail' | 'bomber' | 'musket' | 'thunder' | 'necro';
 export type UnitKind = ClassicKind | NewKind | 'skeleton';
 
@@ -86,7 +86,7 @@ export interface UnitDef {
 
 /**
  * HP, attack, defense, wait and cost of the classic kinds are the level 0 numbers of the original game (2012 Chinese version, see docs/DESIGN.md).
- * How they slide and what their skills do in detail is our own design. The kinds added by the remake are placed on the same curve by their cost.
+ * How they slide and what their skills do in detail is our own design. The kinds we added are placed on the same curve by their cost.
  */
 export const UNITS: Record<UnitKind, UnitDef> = {
   footman: { name: 'Footman', family: 'melee', trait: 'Cheap and dependable, always the first to enlist', hp: 51, atk: 12, def: 4, cooldown: 50, cost: 3, mass: 1, radius: 25, reach: 600, knock: 1.2 },
@@ -133,7 +133,7 @@ export const UNITS: Record<UnitKind, UnitDef> = {
 
 /** The 37 kinds a player can collect, in unlock order: the cheaper, the sooner. */
 export const ROSTER: UnitKind[] = (Object.keys(UNITS) as UnitKind[]).filter((k) => k !== 'skeleton').sort((a, b) => UNITS[a].cost - UNITS[b].cost);
-/** The remake's own additions; all the others come from the original. */
+/** Our own additions; all the others come from the original. */
 export const NEW_KINDS: UnitKind[] = ['engineer', 'wind', 'lightcav', 'assassin', 'banner', 'flail', 'bomber', 'musket', 'thunder', 'necro'];
 
 export const MAX_LEVEL = 15;

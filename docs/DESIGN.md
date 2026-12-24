@@ -1,6 +1,6 @@
 # Design notes
 
-What could still be found about the original game, and why the remake is the way it is. Researched in December 2026.
+What could still be found about the original game, and why this fan tribute is the way it is. Researched in December 2026.
 
 Marks used below: **[S]** stated by a source, **[I]** inferred from screenshots or video, **[?]** not found.
 
@@ -20,7 +20,7 @@ Marks used below: **[S]** stated by a source, **[I]** inferred from screenshots 
 
 The idea comes from *alkkagi*, the Korean pastime of flicking Go stones off a board. Japanese players compared it to flicking erasers off a desk.
 
-Magic Cube is still around. Its 2022 game Barcode Fingermon uses the same kind of flick combat, so the original's art and name still have an owner. No word of an official remake turned up.
+Magic Cube is still around. Its 2022 game Barcode Fingermon uses the same kind of flick combat, so the original's art and name still have an owner. In 2026 its YouTube account answered a player under the trailer that a Steam remaster of Finger Shot RPG is in development and should launch within a year. This game has nothing to do with that one. [S]
 
 ### Battle rules
 
@@ -98,7 +98,7 @@ The complete list comes from tables that the Chinese publisher's account posted 
 
 Reviewers complained about the lack of a proper tutorial, the single battle song and the missing story. In videos the units also look small on the screen.
 
-## The remake
+## The tribute
 
 **Keep how it plays. Make everything else new.** Rules such as flicking, turn order by wait and a team budget are fair to build on. The original's pictures, characters, maps, music and code are not, and none of them are used. The old name appears only as a subtitle, so that people who remember the game can find this one.
 

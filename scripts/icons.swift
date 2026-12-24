@@ -1,4 +1,4 @@
-// Makes the iPhone icon and launch image from public/icon.svg. Run it after changing the icon: swift scripts/icons.swift
+// Makes the iPhone icon, the launch image and the home screen icon of the web version from public/icon.svg. Run it after changing the icon: swift scripts/icons.swift
 import AppKit
 
 let svg = try String(contentsOfFile: "public/icon.svg", encoding: .utf8)
@@ -17,6 +17,8 @@ func render(_ svg: String, _ size: Int, _ path: String, opaque: Bool) throws {
 }
 
 // The system rounds the corners, so the icon has to fill the square without transparency
-try render(svg.replacingOccurrences(of: "rx=\"28\"", with: ""), 1024, "\(assets)/AppIcon.appiconset/AppIcon-512@2x.png", opaque: true)
+let square = svg.replacingOccurrences(of: "rx=\"28\"", with: "")
+try render(square, 1024, "\(assets)/AppIcon.appiconset/AppIcon-512@2x.png", opaque: true)
+try render(square, 180, "public/apple-touch-icon.png", opaque: true)
 let hero = svg.replacingOccurrences(of: "<rect[^>]*/>", with: "", options: .regularExpression)
 for scale in 1...3 { try render(hero, 200 * scale, "\(assets)/Splash.imageset/splash@\(scale)x.png", opaque: false) }

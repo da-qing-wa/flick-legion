@@ -1,1 +1,1 @@
-{ "name": "Flick Legion (Finger Shot RPG Remake)", "short_name": "Flick Legion", "start_url": "./", "display": "fullscreen", "orientation": "landscape", "background_color": "#3f9fe6", "theme_color": "#3f9fe6", "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }] }
+{ "name": "Flick Legion (A Finger Shot RPG Fan Tribute)", "short_name": "Flick Legion", "display": "fullscreen", "background_color": "#3f9fe6", "theme_color": "#3f9fe6", "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }] }

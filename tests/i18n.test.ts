@@ -29,7 +29,7 @@ test('Korean has no Chinese characters left in it', () => {
 });
 
 test('the source is written in English; other languages live in src/lang', () => {
-  for (const f of [...sources, 'CHANGELOG.md', 'docs/DESIGN.md', 'docs/DEVELOPMENT.md', '.github/workflows/release.yml']) if (f !== 'src/i18n.ts') assert.doesNotMatch(read(f), /[\p{Script=Han}\p{Script=Hangul}\p{Script=Hiragana}\p{Script=Katakana}]/u, f);
+  for (const f of [...sources, 'CHANGELOG.md', 'docs/DESIGN.md', 'docs/DEVELOPMENT.md', '.github/workflows/release.yml', '.github/workflows/pages.yml']) if (f !== 'src/i18n.ts') assert.doesNotMatch(read(f), /[\p{Script=Han}\p{Script=Hangul}\p{Script=Hiragana}\p{Script=Katakana}]/u, f);
 });
 
 test('t picks the current language, fills in the slots and hides notes', () => {

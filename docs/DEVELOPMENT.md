@@ -26,7 +26,7 @@ The iPhone version is packaged with [Capacitor](https://capacitorjs.com). All fi
 
 An app signed with a free Apple ID runs for 7 days. After that, press Run again. Do not delete the app first, and the save stays. TestFlight and the App Store need a paid developer account.
 
-The icon and launch screen are made from `public/icon.svg`: after changing it, run `swift scripts/icons.swift`.
+The icon and launch screen are made from `public/icon.svg`, and so is the home screen icon of the web version: after changing it, run `swift scripts/icons.swift`.
 
 ## Build the Android app
 
@@ -91,6 +91,10 @@ npm run dungeon -- 8            # the AI goes down the dungeon 8 times with team
 3. Commit and push to `main`.
 
 GitHub then runs the tests, builds the web version and the Android app and publishes the release, tag included. If anything fails, nothing is published. Raise the last number for fixes (1.0.1) and the middle one for new content (1.1.0).
+
+### The online version
+
+<https://da-qing-wa.github.io/flick-legion/> always runs the latest game on `main`: every push that changes the game is tested and put online by `.github/workflows/pages.yml`, without waiting for a release. It needs **Settings → Pages → Source** set to **GitHub Actions**, once. Adding `?lang=zh`, `?lang=ko` or `?lang=ja` to the address opens it in that language for players who have not chosen one yet.
 
 ### The Android signing key
 

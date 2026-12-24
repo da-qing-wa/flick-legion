@@ -1,10 +1,12 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <b>한국어</b> · <a href="README.ja.md">日本語</a></p>
 
 <h1 align="center">손끝 군단</h1>
-<h3 align="center">핑거샷 RPG 리메이크</h3>
+<h3 align="center">핑거샷 RPG 팬 헌정작</h3>
 <p align="center">손가락 하나로 톡, <i>풍덩!</i></p>
 
 <p align="center"><img src="https://img.shields.io/badge/%EB%B3%91%EC%82%AC%2037%EC%A2%85-2f7de1?style=for-the-badge" alt="병사 37종"> <img src="https://img.shields.io/badge/%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%A7%80%20100%EA%B0%9C-f28c28?style=for-the-badge" alt="스테이지 100개"> <img src="https://img.shields.io/badge/%EB%B3%B4%EC%8A%A4%2010%EB%AA%85-d63c2f?style=for-the-badge" alt="보스 10명"> <img src="https://img.shields.io/badge/%EB%81%9D%EC%97%86%EB%8A%94%20%EB%8D%98%EC%A0%84-5b3f8c?style=for-the-badge" alt="끝없는 던전"> <img src="https://img.shields.io/badge/%EA%B4%91%EA%B3%A0%EB%8F%84%20%EA%B2%B0%EC%A0%9C%EB%8F%84%20%EC%97%86%EC%9D%8C-2e9d5b?style=for-the-badge" alt="광고도 결제도 없음"></p>
+
+<p align="center"><a href="https://da-qing-wa.github.io/flick-legion/?lang=ko"><img src="https://img.shields.io/badge/%EC%84%A4%EC%B9%98%20%EC%97%86%EC%9D%B4%20%EB%B0%94%EB%A1%9C%20%ED%94%8C%EB%A0%88%EC%9D%B4-d9402f?style=for-the-badge" alt="설치 없이 바로 플레이"></a></p>
 
 <p align="center"><img src="docs/images/ko/title.jpg" width="100%" alt="타이틀 화면"></p>
 
@@ -279,9 +281,11 @@
 
 ## 시작하기
 
+**바로 플레이.** 휴대폰이나 컴퓨터에서 [온라인 버전](https://da-qing-wa.github.io/flick-legion/?lang=ko)을 열면 된다. 설치할 필요가 없다. iPhone이라면 Safari에서 열고 공유, 홈 화면에 추가를 차례로 누른 뒤 홈 화면에서 실행하자. 전체 화면으로 즐길 수 있고 저장도 오래 남는다. (Safari는 일주일 동안 열지 않은 사이트의 데이터를 지울 수 있다. Safari에서 만든 저장은 홈 화면으로 옮겨지지 않으니 처음부터 이렇게 하는 편이 좋다.)
+
 **안드로이드 폰에서.** 휴대폰으로 [최신 릴리스](https://github.com/da-qing-wa/flick-legion/releases/latest)를 열고 `flick-legion-….apk`를 받아 누르면 설치된다. 처음에는 브라우저가 앱을 설치해도 되는지 묻는데, 허용하면 된다. 안드로이드 8 이상이 필요하고, 설치한 뒤에는 인터넷이 없어도 된다. 새 버전이 나오면 그 위에 그대로 설치하면 되고, 저장 데이터는 남는다.
 
-**브라우저에서.** [최신 릴리스](https://github.com/da-qing-wa/flick-legion/releases/latest)에서 `flick-legion-web-…zip`을 받아 압축을 풀고, 그 폴더에서 작은 웹 서버를 켠다. (`index.html`을 더블클릭하면 열리지 않는다. 브라우저가 그렇게 연 게임을 막기 때문이다.)
+**컴퓨터에 내려받아 오프라인으로.** [최신 릴리스](https://github.com/da-qing-wa/flick-legion/releases/latest)에서 `flick-legion-web-…zip`을 받아 압축을 풀고, 그 폴더에서 작은 웹 서버를 켠다. (`index.html`을 더블클릭하면 열리지 않는다. 브라우저가 그렇게 연 게임을 막기 때문이다.)
 
 ```bash
 python3 -m http.server 8000
@@ -310,4 +314,6 @@ npm run dev
 
 ## 원작에 대하여
 
-이 게임은 팬이 만든 비공식, 비상업 리메이크다. 원작 핑거샷 RPG(Finger Shot RPG)를 만든 매직큐브와는 관계가 없다. 예전 이름은 그 게임을 그리워하는 사람이 찾아올 수 있도록 적어 두었을 뿐이다. 원작의 그림, 소리, 지도, 코드는 하나도 쓰지 않았다.
+이 게임은 팬이 만든 비공식, 비상업 헌정작이다. 원작 핑거샷 RPG(Finger Shot RPG)를 만든 매직큐브와는 관계가 없다. 예전 이름은 그 게임을 그리워하는 사람이 찾아올 수 있도록 적어 두었을 뿐이다. 원작의 그림, 소리, 지도, 코드는 하나도 쓰지 않았다.
+
+이 프로젝트는 [MIT 라이선스](LICENSE)로 공개한 오픈 소스다. 저작권 표시만 남겨 두면 자유롭게 쓰고 고쳐도 된다.

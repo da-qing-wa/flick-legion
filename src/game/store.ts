@@ -24,3 +24,6 @@ export async function restore(): Promise<void> {
   });
   backup = (key, value) => void Preferences.set({ key, value });
 }
+
+/** True in the browser of an iPhone or iPad: it may delete a site's data after a week without a visit, unless the site was added to the home screen. */
+export const losesSaves = (): boolean => !('Capacitor' in window) && navigator.maxTouchPoints > 1 && (navigator as { standalone?: boolean }).standalone === false;

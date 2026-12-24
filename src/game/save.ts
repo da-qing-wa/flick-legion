@@ -31,7 +31,7 @@ export function firstTime(key: string): boolean {
 export const onLang: (() => void)[] = [];
 function applyLang(): void {
   document.documentElement.lang = LANGS.find((l) => l.id === currentLang())!.html;
-  document.title = t('Flick Legion (Finger Shot RPG Remake)');
+  document.title = t('Flick Legion (A Finger Shot RPG Fan Tribute)');
 }
 /** English by default; a choice is remembered. */
 export function chooseLang(id: Lang): void {
@@ -40,6 +40,7 @@ export function chooseLang(id: Lang): void {
   applyLang();
   onLang.forEach((f) => f());
 }
-const saved = LANGS.find((l) => l.id === read('lang'));
+// A link can ask for a language, as in ?lang=ja; the player's own choice wins
+const saved = LANGS.find((l) => l.id === (read('lang') ?? new URLSearchParams(location.search).get('lang')));
 if (saved) setLang(saved.id);
 applyLang();
